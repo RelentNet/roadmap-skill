@@ -28,7 +28,7 @@ skills directory. It has **no dependencies** beyond `node` on your `PATH`.
 **One-liner (personal — available in every project):**
 
 ```bash
-git clone https://github.com/itkujo/roadmap-skill.git && \
+git clone https://github.com/RelentNet/roadmap-skill.git && \
   cp -R roadmap-skill/roadmap ~/.claude/skills/roadmap
 ```
 
@@ -36,7 +36,7 @@ git clone https://github.com/itkujo/roadmap-skill.git && \
 current repo's `.claude/skills/`):
 
 ```bash
-git clone https://github.com/itkujo/roadmap-skill.git
+git clone https://github.com/RelentNet/roadmap-skill.git
 cd roadmap-skill
 ./install.sh            # → ~/.claude/skills/roadmap
 ./install.sh --project  # → ./.claude/skills/roadmap
