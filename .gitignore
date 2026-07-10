@@ -1,0 +1,11 @@
+# Local design reference — contains real internal project data; keep out of the repo.
+reference-roadmap.html
+
+# OS / editor cruft
+.DS_Store
+*.swp
+Thumbs.db
+
+# Node (the skill itself is zero-dependency, but keep these ignored just in case)
+node_modules/
+npm-debug.log*
